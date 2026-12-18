@@ -20,7 +20,7 @@ Software that IT Titans operates or offers to others.
 
 | Repository | What it is |
 |---|---|
-| [ado-auditor](https://github.com/IT-Titans/ado-auditor) | Audits and exports Azure DevOps project data. .NET backend with a Nuxt frontend. Developed in Azure DevOps; the repository here is the published mirror. |
+| [ado-auditor](https://github.com/IT-Titans/ado-auditor) | Security audit for Azure DevOps organizations: finds risky tokens, keys and permissions. .NET backend with a Nuxt frontend. We run it at [ado-auditor.com](https://ado-auditor.com) and develop it in this repository. |
 
 ### Maintained
 
@@ -29,7 +29,7 @@ Tools under active development whose build output people use.
 | Repository | What it is |
 |---|---|
 | [PrivacyScanner](https://github.com/IT-Titans/PrivacyScanner) | Scans files for personal and sensitive data using configurable regex patterns and optional SpaCy NLP. A training project of our apprentices. Its results are a starting point for manual review, not certified GDPR compliance. |
-| [titans-vault-sync](https://github.com/IT-Titans/titans-vault-sync) | Web tool that transfers secrets from one Azure Key Vault to another. |
+| [titans-vault-sync](https://github.com/IT-Titans/titans-vault-sync) | Web tool that compares the secrets of two Azure Key Vaults and copies single secrets from one vault to the other. |
 
 ### Frozen
 
